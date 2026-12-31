@@ -11,7 +11,7 @@
 2. **使用 EndNote / NoteExpress / Mendeley**：市面上多数无痕跳转工具只支持单一软件，换用 EndNote 或 NoteExpress 就无法无损跳转或导出干净的可点击 PDF；
 3. **传统宏或自带超链接破坏排版**：一跑脚本正文角标全变**蓝色+下划线**，甚至把小上标撑大成正文字号，不符合学位论文盲审与期刊排版规范。
 
-**RefLink Pro 全能版（v0.7.2）** 完整包含 **Plus 版 + 标准版全部功能**，并搭载全新**通用引文与参考文献智能识别引擎**：
+**RefLink Pro 全能版（v0.7.3）** 完整包含 **Plus 版 + 标准版全部功能**，并搭载全新**通用引文与参考文献智能识别引擎**：
 - **纯文本与全文献软件通吃**：原生支持 **手敲纯文本引文**（`[1]`、`[1, 3-5]`、`［1］`、无括号真实上标 `¹⁻³`、中英文作者-年份 `(Smith, 2020)` / `张三等（2022）`），同时全面兼容 **EndNote、NoteExpress、Mendeley、Citavi、Word 内置引文与 Zotero**（包括同一篇论文里“文献插件 + 手敲纯文本”混合使用）！
 - **学术级防误判保护**：自动识别文末「参考文献 / 参 考 文 献 / References」（自动跳过前文目录，在「致谢 / 附录 / 利益冲突」前自动截止），支持 Word/WPS 自动编号文献表，并**智能排除 `m²`、`kg/m²`、`cm³`、`10⁶`、`R²`、`χ²`、`(P<0.05)` 等单位与统计符号**，绝不乱跳或误加链接！
 - **写作安全跳转 + 定稿无痕可点击 PDF 双模式**：日常改稿零蓝字、零下划线、不破坏活动引文域；定稿副本一键写入内部书签超链接并自动还原**纯黑字体、无下划线、原小上标大小**，导出 PDF 后外审专家与审稿人点击任意角标瞬间直达参考文献！
@@ -39,12 +39,12 @@
 
 | 对应平台 | GitHub 安装包直链 | 图文 PDF 教程 | 百度网盘极速下载 | 适用环境与说明 |
 | :--- | :--- | :--- | :--- | :--- |
-| **Mac · WPS 文字（Pro 全能版）** | [RefLink-0.7.2-macOS.zip](https://github.com/huangshaoxiang123/RefLink-Pro/releases/latest/download/RefLink-0.7.2-macOS.zip) (240 KB) | [图文 PDF 教程](https://github.com/huangshaoxiang123/RefLink-Pro/releases/latest/download/RefLink-Pro-Mac-WPS-Guide.pdf) | [网盘下载](https://pan.baidu.com/s/1EH6luRoGJxggh8ZqOmQ7Zg?pwd=8biw)（码 `8biw`） | macOS 12+，支持纯文本 / EndNote / NoteExpress / Zotero，正文/脚注/尾注 + 导出可点击 PDF |
-| **Windows · WPS 文字（Pro 全能版）** | [RefLink-WPS-0.7.2-Windows.zip](https://github.com/huangshaoxiang123/RefLink-Pro/releases/latest/download/RefLink-WPS-0.7.2-Windows.zip) (217 KB) | [图文 PDF 教程](https://github.com/huangshaoxiang123/RefLink-Pro/releases/latest/download/RefLink-Pro-Windows-WPS-Guide.pdf) | [网盘下载](https://pan.baidu.com/s/1v0TWLQ5Xmvjk33Ed0afvcQ?pwd=ahve)（码 `ahve`） | Windows 10/11 + WPS 2019+，支持纯文本 / EndNote / NoteExpress / Zotero + 导出可点击 PDF |
-| **Mac · Microsoft Word（Pro 全能版）** | [RefLink-Word-0.7.2-macOS.zip](https://github.com/huangshaoxiang123/RefLink-Pro/releases/latest/download/RefLink-Word-0.7.2-macOS.zip) (31 KB) | [图文 PDF 教程](https://github.com/huangshaoxiang123/RefLink-Pro/releases/latest/download/RefLink-Pro-Mac-Word-Guide.pdf) | [网盘下载](https://pan.baidu.com/s/1EqvpnGZGA1mwLwNh8mIrig?pwd=rw8i)（码 `rw8i`） | macOS 12+ + Microsoft 365 / Word 16.x（支持 WordApi 1.5），全文献引擎跳转 + 导出可点击 PDF |
-| **Windows · Microsoft Word（Pro 全能版）** | [RefLink-Word-0.7.2-Windows.zip](https://github.com/huangshaoxiang123/RefLink-Pro/releases/latest/download/RefLink-Word-0.7.2-Windows.zip) (10 KB) | [图文 PDF 教程](https://github.com/huangshaoxiang123/RefLink-Pro/releases/latest/download/RefLink-Pro-Windows-Word-Guide.pdf) | [网盘下载](https://pan.baidu.com/s/10pPQJjS3kHJxfzC_a0EQDw?pwd=qgyq)（码 `qgyq`） | Windows 10/11 + Microsoft 365 / 现代 Office 2021（支持 WordApi 1.5），全文献引擎跳转 + 导出可点击 PDF |
+| **Mac · WPS 文字（Pro 全能版）** | [RefLink-0.7.3-macOS.zip](https://github.com/huangshaoxiang123/RefLink-Pro/releases/latest/download/RefLink-0.7.3-macOS.zip) (247 KB) | [图文 PDF 教程](https://github.com/huangshaoxiang123/RefLink-Pro/releases/latest/download/RefLink-Pro-Mac-WPS-Guide.pdf) | [网盘下载](https://pan.baidu.com/s/1EH6luRoGJxggh8ZqOmQ7Zg?pwd=8biw)（码 `8biw`） | macOS 12+，支持纯文本 / EndNote / NoteExpress / Zotero，正文/脚注/尾注 + 导出可点击 PDF |
+| **Windows · WPS 文字（Pro 全能版）** | [RefLink-WPS-0.7.3-Windows.zip](https://github.com/huangshaoxiang123/RefLink-Pro/releases/latest/download/RefLink-WPS-0.7.3-Windows.zip) (226 KB) | [图文 PDF 教程](https://github.com/huangshaoxiang123/RefLink-Pro/releases/latest/download/RefLink-Pro-Windows-WPS-Guide.pdf) | [网盘下载](https://pan.baidu.com/s/1v0TWLQ5Xmvjk33Ed0afvcQ?pwd=ahve)（码 `ahve`） | Windows 10/11 + WPS 2019+，支持纯文本 / EndNote / NoteExpress / Zotero + 导出可点击 PDF |
+| **Mac · Microsoft Word（Pro 全能版）** | [RefLink-Word-0.7.3-macOS.zip](https://github.com/huangshaoxiang123/RefLink-Pro/releases/latest/download/RefLink-Word-0.7.3-macOS.zip) (31 KB) | [图文 PDF 教程](https://github.com/huangshaoxiang123/RefLink-Pro/releases/latest/download/RefLink-Pro-Mac-Word-Guide.pdf) | [网盘下载](https://pan.baidu.com/s/1EqvpnGZGA1mwLwNh8mIrig?pwd=rw8i)（码 `rw8i`） | macOS 12+ + Microsoft 365 / Word 16.x（支持 WordApi 1.5），全文献引擎跳转 + 导出可点击 PDF |
+| **Windows · Microsoft Word（Pro 全能版）** | [RefLink-Word-0.7.3-Windows.zip](https://github.com/huangshaoxiang123/RefLink-Pro/releases/latest/download/RefLink-Word-0.7.3-Windows.zip) (10 KB) | [图文 PDF 教程](https://github.com/huangshaoxiang123/RefLink-Pro/releases/latest/download/RefLink-Pro-Windows-Word-Guide.pdf) | [网盘下载](https://pan.baidu.com/s/10pPQJjS3kHJxfzC_a0EQDw?pwd=qgyq)（码 `qgyq`） | Windows 10/11 + Microsoft 365 / 现代 Office 2021（支持 WordApi 1.5），全文献引擎跳转 + 导出可点击 PDF |
 
-> 💡 **国内校园网极速下载（分平台百度网盘）**：若直连 GitHub 较慢，可直接点击对应网盘链接下载同款 `v0.7.2` 安装包与高清图文教程 PDF：
+> 💡 **国内校园网极速下载（分平台百度网盘）**：若直连 GitHub 较慢，可直接点击对应网盘链接下载同款 `v0.7.3` 安装包与高清图文教程 PDF：
 > - **Mac · WPS**：[https://pan.baidu.com/s/1EH6luRoGJxggh8ZqOmQ7Zg?pwd=8biw](https://pan.baidu.com/s/1EH6luRoGJxggh8ZqOmQ7Zg?pwd=8biw) &nbsp;|&nbsp; 提取码：`8biw`
 > - **Win · WPS**：[https://pan.baidu.com/s/1v0TWLQ5Xmvjk33Ed0afvcQ?pwd=ahve](https://pan.baidu.com/s/1v0TWLQ5Xmvjk33Ed0afvcQ?pwd=ahve) &nbsp;|&nbsp; 提取码：`ahve`
 > - **Mac · Word**：[https://pan.baidu.com/s/1EqvpnGZGA1mwLwNh8mIrig?pwd=rw8i](https://pan.baidu.com/s/1EqvpnGZGA1mwLwNh8mIrig?pwd=rw8i) &nbsp;|&nbsp; 提取码：`rw8i`
@@ -60,7 +60,7 @@
 
 ### 模式 B：论文定稿 · 导出黑字无下划线可点击 PDF
 1. **另存定稿副本**：准备提交盲审、答辩或期刊投稿前，先另存一份副本（如 `论文-定稿导出PDF版.docx`）。
-2. **生成 PDF 跳转**：在副本中点击 `RefLink 交叉引用` → **生成 PDF 跳转** 并确认（复合角标如 `[2-3]` 会自动分别映射首尾文献，且强制锁定黑色、无下划线、原小上标）。
+2. **生成 PDF 跳转**：在副本中点击 `RefLink 交叉引用` → **生成 PDF 跳转**，在确认弹窗中可按需选择 **「保持原稿颜色（默认推荐，原蓝保蓝/原黑保黑）」「统一黑色（无下划线）」「统一学术蓝（无下划线）」**，并严格锁定原字号、加粗、斜体、上下标与中英文方括号字形不变。
 3. **正确导出 PDF**：
    - **Mac / Windows WPS**：点击 **文件 → 输出为 PDF**；
    - **Mac Microsoft Word**：点击 **文件 → 另存为 → 文件格式选 PDF → 勾选「最适合电子分发和辅助功能」**（切勿使用系统“打印 → 存储为 PDF”）；
@@ -72,7 +72,7 @@
 
 1. **免费只读检测**：安装后无需激活即可对自己的论文运行 **「检查文档（WPS）/ 检测（Word）」**，直接查看识别到的参考文献条数、引文来源类型（如 `纯文本引文`、`EndNote 引文域`、`Zotero 引文域`）与可跳转片段总数。
 2. **一机一码永久有效**：点击功能按钮查看**本机机器码**（`RLD-XXXX-XXXX-XXXX`），联系作者获取 **Pro 全能版永久激活码（`RLKX-` 开头）** 或 `.txt` 激活文件（Mac WPS 支持一键导入 `.txt` 自动激活）。
-3. **老用户补差价丝滑升级**：已购标准版（`RLK1-`）或 Plus 版（`RLKP-`）的用户，安装 `v0.7.2` 后凭同台设备机器码联系作者补差价获取 `RLKX-` 激活码，粘贴或导入即可原地升级至 Pro 全能版！
+3. **老用户补差价丝滑升级**：已购标准版（`RLK1-`）或 Plus 版（`RLKP-`）的用户，安装 `v0.7.3` 后凭同台设备机器码联系作者补差价获取 `RLKX-` 激活码，粘贴或导入即可原地升级至 Pro 全能版！
 
 ---
 
